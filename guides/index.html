@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Toolkit | Harrison B. Konsker</title>
+  <meta name="description" content="Seven free AI workflows for studying medicine, with skills to download and prompts to copy." />
+  <meta property="og:title" content="AI Toolkit | Harrison B. Konsker" />
+  <meta property="og:description" content="Seven free AI workflows for studying medicine, with skills to download and prompts to copy." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harrisonkonsker.github.io/guides/" />
+  <meta property="og:image" content="https://harrisonkonsker.github.io/portrait.jpg" />
+  <link rel="canonical" href="https://harrisonkonsker.github.io/guides/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,650;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+  <header class="sitebar">
+    <a class="sitename" href="/">Harrison B. Konsker</a>
+    <nav aria-label="Main">
+      <a href="/">About Me</a>
+      <a href="/guides/" aria-current="page" data-toolkit>AI Toolkit</a>
+      <a href="/research/">Research</a>
+      <a href="/talks/">Talks</a>
+      <a href="/community/">Community</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="block" id="toolkit">
+      <div class="container">
+        <div class="section-eyebrow">Toolkit</div>
+        <h2>Seven workflows for AI in medical education.</h2>
+        <p class="research-lede">These are the tools I use to study medicine at Stanford. Three are custom Claude skills I built. Each can be downloaded and used in your own personal Claude account. Four are workflows you can follow with any model. All free to use, modify, and share. <strong>Never used AI for studying? This page is built for you.</strong> Click any tool below for step-by-step instructions.</p>
+
+        <div class="toolkit-grid">
+          <article class="tool-card">
+            <div class="tool-header">
+              <div class="tool-name">Lecture to Study Guide</div>
+              <span class="tool-type">Claude Skill</span>
+            </div>
+            <p class="tool-desc">Drop in a lecture PDF and your learning objectives, generate a premium-formatted Word study guide (.docx) with MEMORIZE and EXAM TRAP callout boxes, comparison tables, and a Big Picture overview. Saves hours of organizing.</p>
+            <div class="tool-meta">
+              <span class="tool-tag">Med Student</span>
+              <span class="tool-tag">Preclinical</span>
+              <span class="tool-tag">.docx output</span>
+            </div>
+            <a href="#tool-lecture-to-study-guide" class="tool-link">View instructions & download <span class="arrow">↓</span></a>
+          </article>
+          <article class="tool-card">
+            <div class="tool-header">
+              <div class="tool-name">Mnemonic Image Generator</div>
+              <span class="tool-type">Claude + Gemini</span>
+            </div>
+            <p class="tool-desc">Generate vivid AI image prompts that encode both a medical term's NAME and its MEANING into one memorable scene. Pair with Gemini to render the image. Built for terms that refuse to stick.</p>
+            <div class="tool-meta">
+              <span class="tool-tag">Med Student</span>
+              <span class="tool-tag">Memory</span>
+              <span class="tool-tag">Image output</span>
+            </div>
+            <a href="#tool-mnemonic-image" class="tool-link">View instructions & download <span class="arrow">↓</span></a>
+          </article>
+          <article class="tool-card">
+            <div class="tool-header">
+              <div class="tool-name">Anki Flashcard Creator</div>
+              <span class="tool-type">Claude Skill</span>
+            </div>
+            <p class="tool-desc">Upload a lecture PDF, generate an interactive HTML study guide PLUS a ready-to-import .apkg Anki deck. L2-first Stanford Med workflow: prioritizes integration cards over rote recall. <strong>Manually making thousands of cards is becoming extinct.</strong></p>
+            <div class="tool-meta">
+              <span class="tool-tag">Med Student</span>
+              <span class="tool-tag">Spaced Repetition</span>
+              <span class="tool-tag">.apkg output</span>
+            </div>
+            <a href="#tool-anki-flashcard-creator" class="tool-link">View instructions & download <span class="arrow">↓</span></a>
+          </article>
+          <article class="tool-card">
+            <div class="tool-header">
+              <div class="tool-name">Lecture-as-Podcast</div>
+              <span class="tool-type">NotebookLM</span>
+            </div>
+            <p class="tool-desc">Turn any lecture into a 15-minute conversational podcast. Interactive mode lets you pause the hosts and ask questions in real time.</p>
+            <div class="tool-meta">
+              <span class="tool-tag">Med Student</span>
+              <span class="tool-tag">Audio Learning</span>
+              <span class="tool-tag">Free Tool</span>
+            </div>
+            <a href="#tool-notebooklm" class="tool-link">View instructions <span class="arrow">↓</span></a>
+          </article>
+          <article class="tool-card">
+            <div class="tool-header">
+              <div class="tool-name">Lecture-to-Diagram</div>
+              <span class="tool-type">ChatGPT</span>
+            </div>
+            <p class="tool-desc">When the lecture doesn't click, generate a visual diagram organized by the most important categories of the content. AI didn't change what's true. It changed how my brain perceives it.</p>
+            <div class="tool-meta">
+              <span class="tool-tag">Visual Learner</span>
+              <span class="tool-tag">Mechanism-heavy</span>
+              <span class="tool-tag">Free Tool</span>
+            </div>
+            <a href="#tool-diagram" class="tool-link">View instructions <span class="arrow">↓</span></a>
+          </article>
+          <article class="tool-card">
+            <div class="tool-header">
+              <div class="tool-name">Practice Question Builder</div>
+              <span class="tool-type">Claude Workflow</span>
+            </div>
+            <p class="tool-desc">Turn a lecture's learning objectives into a practice exam that cannot skip anything. A coverage gate catches the plain mechanism and definition objectives an AI would otherwise pass over, which are the ones that show up on exams.</p>
+            <div class="tool-meta">
+              <span class="tool-tag">Med Student</span>
+              <span class="tool-tag">Exam Prep</span>
+              <span class="tool-tag">Any Model</span>
+            </div>
+            <a href="#tool-practice-questions" class="tool-link">View instructions <span class="arrow">↓</span></a>
+          </article>
+          <article class="tool-card">
+            <div class="tool-header">
+              <div class="tool-name">Virtual Patient Simulator</div>
+              <span class="tool-type">ChatGPT Workflow</span>
+            </div>
+            <p class="tool-desc">Interview a patient who has the disease you just studied. You ask the questions, they answer in their own words, and afterward you find out what you never thought to ask. Practice eliciting findings, not just recognizing them.</p>
+            <div class="tool-meta">
+              <span class="tool-tag">Med Student</span>
+              <span class="tool-tag">History Taking</span>
+              <span class="tool-tag">Any Model</span>
+            </div>
+            <a href="#tool-virtual-patient" class="tool-link">View instructions <span class="arrow">↓</span></a>
+          </article>
+
+        </div>
+        <div class="instructions-block">
+          <h3 class="instructions-title">How to use each tool</h3>
+          <details class="tool-detail" id="tool-lecture-to-study-guide">
+            <summary>
+              <span class="detail-summary-left">
+                <span class="detail-tool-name">Lecture to Study Guide</span>
+                <span class="detail-tool-type">Claude Skill</span>
+              </span>
+              <span class="detail-toggle">+</span>
+            </summary>
+            <div class="detail-body">
+              <div class="skill-meta">
+                <span>Skill folder: <code>lecture-to-study-guide</code></span>
+              </div>
+
+              <h4>What it does</h4>
+              <p>Takes a medical lecture (PDF + learning objectives) and outputs a polished, premium-formatted Word study guide (.docx) with Calibri/Arial typography, cardinal-red accents, MEMORIZE and EXAM TRAP callout boxes, comparison tables, and a "Big Picture" overview section. Anti-hallucination by design: every fact comes from your slides or stated learning objectives, never from external board prep.</p>
+
+              <div class="download-box">
+                <div class="download-box-text">
+                  <strong>Download the skill</strong>
+                  <span>Includes SKILL.md, scripts, example output, and format spec. Unzip into your Claude skills folder, or attach the SKILL.md directly in any Claude conversation.</span>
+                </div>
+                <a href="/skills-and-guides/skills/lecture-to-study-guide.zip" download class="download-btn">Download .zip ↓</a>
+              </div>
+
+              <div class="beginner-note">
+                <strong>Never used a Claude skill before?</strong> Read the instructions below. The "Easiest path" works for anyone, even with no technical background.
+              </div>
+
+              <h4>What you need</h4>
+              <ul>
+                <li>A free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a></li>
+                <li>Your lecture in PDF format (export from PowerPoint if needed)</li>
+                <li>Your learning objectives: a list of what your school says you should know after the lecture</li>
+              </ul>
+
+              <h4>How to use: Easiest path (no setup)</h4>
+              <ol>
+                <li>Click the download button above. You'll get a .zip file.</li>
+                <li>Unzip it. You'll see a file called <code>SKILL.md</code> inside the folder.</li>
+                <li>Go to <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and start a new chat.</li>
+                <li>Drag <code>SKILL.md</code> into the chat, drag your lecture PDF in too, and your learning objectives.</li>
+                <li>Type: <em>"Please read the entire SKILL.md and follow its instructions to build me a study guide from this lecture."</em></li>
+                <li>Wait ~5 minutes. Claude returns a downloadable .docx file.</li>
+              </ol>
+
+              <h4>How to use: Power path (Claude Code)</h4>
+              <ol>
+                <li>Unzip the download into <code>~/.claude/skills/</code> on your computer</li>
+                <li>Restart Claude Code</li>
+                <li>In any conversation, say: <code>Use the lecture-to-study-guide skill on this lecture.</code> (with files attached)</li>
+              </ol>
+
+              <h4>Tips</h4>
+              <ul>
+                <li>Works best on lectures 50–200 slides long</li>
+                <li>For .pptx files: export to PDF first</li>
+                <li>Always include learning objectives. The skill uses them as the spine of the study guide and is anti-hallucination by design (it won't add facts from outside your slides)</li>
+              </ul>
+            </div>
+          </details>
+          <details class="tool-detail" id="tool-mnemonic-image">
+            <summary>
+              <span class="detail-summary-left">
+                <span class="detail-tool-name">Mnemonic Image Generator</span>
+                <span class="detail-tool-type">Claude + Gemini</span>
+              </span>
+              <span class="detail-toggle">+</span>
+            </summary>
+            <div class="detail-body">
+              <div class="skill-meta">
+                <span>Skill folder: <code>mnemonic-image</code></span>
+              </div>
+
+              <h4>What it does</h4>
+              <p>You give it a medical term (a drug, condition, anatomy term, pathology, microbiology). It returns a vivid AI image prompt that encodes both the term's NAME (via syllable sound-alike hooks) and its MEANING (via scene composition). You then paste that prompt into Gemini to render the actual image. This is how I made the Gordon-Ramsay-in-a-Hunt-outfit image for Ramsay Hunt syndrome.</p>
+
+              <div class="download-box">
+                <div class="download-box-text">
+                  <strong>Download the skill</strong>
+                  <span>Includes the SKILL.md file. Unzip and drop into Claude. It works the same way as the other skills.</span>
+                </div>
+                <a href="/skills-and-guides/skills/mnemonic-image.zip" download class="download-btn">Download .zip ↓</a>
+              </div>
+
+              <div class="beginner-note">
+                <strong>Never used AI for memory tricks before?</strong> This is the easiest skill to start with. One sentence in, one image out, ready to paste into your Anki cards.
+              </div>
+
+              <h4>What you need</h4>
+              <ul>
+                <li>A free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> (generates the prompt)</li>
+                <li>A free Gemini account at <a href="https://gemini.google.com" target="_blank" rel="noopener">gemini.google.com</a> (renders the image with the Nano Banana model)</li>
+                <li>Optional: Anki to attach the image to a flashcard</li>
+              </ul>
+
+              <div class="beginner-note">
+                <strong>What is Nano Banana?</strong> "Nano Banana" is Google's nickname for Gemini's image generation model (Gemini 2.5 Flash Image). It produces sharper, more consistent images than other free image generators. You access it inside the regular Gemini chat by including the phrase <code>using nanobanana</code> at the start of your image prompt.
+              </div>
+
+              <h4>How to use: Easiest path</h4>
+              <ol>
+                <li>Click the download button above. You'll get a .zip file.</li>
+                <li>Unzip it. You'll see a file called <code>SKILL.md</code>.</li>
+                <li>Go to <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and start a new chat.</li>
+                <li>Drag <code>SKILL.md</code> into the chat.</li>
+                <li>Type: <em>"Please read the entire SKILL.md and generate a mnemonic image prompt for the term: [YOUR MEDICAL TERM]."</em></li>
+                <li>Claude returns a syllable breakdown plus a detailed image prompt.</li>
+                <li>Copy the image prompt.</li>
+                <li>Open <a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a> and start a new chat.</li>
+                <li>Paste this format into Gemini:
+                  <pre><code>using nanobanana [paste Claude's image prompt here]</code></pre>
+                </li>
+                <li>Gemini generates the image with the Nano Banana model. Download and save it.</li>
+              </ol>
+
+              <h4>Why two AI tools?</h4>
+              <ul>
+                <li><strong>Claude</strong> is better at the linguistic puzzle (breaking the term into syllables, encoding meaning into a scene)</li>
+                <li><strong>Gemini's Nano Banana</strong> produces sharper, more detailed medical illustrations than Claude's built-in image generation</li>
+              </ul>
+
+              <h4>The exact prompt format I use in Gemini</h4>
+              <p>Every time, with no exceptions:</p>
+              <pre><code>using nanobanana [Claude's image prompt]</code></pre>
+              <p>The <code>using nanobanana</code> prefix tells Gemini to invoke the Nano Banana image model specifically. Without it, you may get a worse image generator or a text-only response.</p>
+
+              <h4>Example: Ramsay Hunt Syndrome</h4>
+              <p>The output prompt: <em>Gordon Ramsay in a brown hunting outfit, holding cranial nerve VII like a fishing rod, standing in a forest filled with chickenpox-virus pumpkins. His ear has painful red vesicles. A clock reads "72 hours."</em></p>
+              <p>One scene encodes: Ramsay (Gordon Ramsay), Hunt (hunting outfit), CN VII (rod with VII), VZV / chickenpox (pumpkins), painful ear vesicles, 72-hour treatment window.</p>
+            </div>
+          </details>
+          <details class="tool-detail" id="tool-anki-flashcard-creator">
+            <summary>
+              <span class="detail-summary-left">
+                <span class="detail-tool-name">Anki Flashcard Creator</span>
+                <span class="detail-tool-type">Claude Skill</span>
+              </span>
+              <span class="detail-toggle">+</span>
+            </summary>
+            <div class="detail-body">
+              <div class="skill-meta">
+                <span>Skill folder: <code>anki-flashcard-creator</code></span>
+              </div>
+
+              <h4>What it does</h4>
+              <p>Upload a medical lecture PDF and generate two things: (1) an interactive HTML study guide for first-pass learning, and (2) a ready-to-import .apkg Anki deck for spaced repetition. The skill uses the <strong>L2-first</strong> Stanford Med workflow (explained below).</p>
+
+              <h4>What "L2-first" means</h4>
+              <p>L1 and L2 refer to <em>cognitive levels</em> of a learning objective, not year of medical school:</p>
+              <ul>
+                <li><strong>L1 (Level 1)</strong>: Pure recall. Isolated facts. <em>"What is pyknosis?"</em></li>
+                <li><strong>L2 (Level 2)</strong>: Integration and relationships. <em>"What is the cascade of nuclear changes in necrosis: pyknosis → karyorrhexis → karyolysis?"</em></li>
+              </ul>
+              <p>The skill prioritizes L2 cards (70–85% of every deck) and uses L1 cards sparingly (5–15%) only when a fact is truly irreducible. Why? Because L2 cards force you to retrieve the underlying L1 fact <em>and</em> the relationship that makes it meaningful. You learn the disease, not the slide. The deck stays lean, retention goes up, leech cards go down.</p>
+
+              <div class="download-box">
+                <div class="download-box-text">
+                  <strong>Download the skill</strong>
+                  <span>Includes the full SKILL.md (55KB of instructions). Unzip and drop into Claude. Claude will read the whole thing and follow the L2-first Stanford Med workflow.</span>
+                </div>
+                <a href="/skills-and-guides/skills/anki-flashcard-creator.zip" download class="download-btn">Download .zip ↓</a>
+              </div>
+
+              <div class="beginner-note">
+                <strong>Never used Anki before?</strong> Anki is a free flashcard app that uses spaced repetition: it shows you cards right before you would forget them. Download it at <a href="https://apps.ankiweb.net" target="_blank" rel="noopener">apps.ankiweb.net</a>. The .apkg file this skill creates imports directly into Anki as a new deck.
+              </div>
+
+              <h4>What you need</h4>
+              <ul>
+                <li>A free Claude account at <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a></li>
+                <li>Anki installed (free at <a href="https://apps.ankiweb.net" target="_blank" rel="noopener">apps.ankiweb.net</a>)</li>
+                <li>Your lecture PDF</li>
+              </ul>
+
+              <h4>How to use: Easiest path</h4>
+              <ol>
+                <li>Click the download button above. You'll get a .zip file.</li>
+                <li>Unzip it. You'll see a file called <code>SKILL.md</code>.</li>
+                <li>Go to <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a> and start a new chat.</li>
+                <li>Drag <code>SKILL.md</code> into the chat. Drag your lecture PDF in too.</li>
+                <li>Type: <em>"Please read the entire SKILL.md and generate Anki flashcards from this lecture, following the L2-first workflow."</em></li>
+                <li>Wait. Claude generates an interactive HTML study guide first, then derives the Anki cards from it.</li>
+                <li>Download the .apkg file Claude provides.</li>
+                <li>In Anki: File → Import → select the .apkg → all cards import as a new deck.</li>
+              </ol>
+
+              <h4>Bonus features</h4>
+              <ul>
+                <li><strong>Cross-reference against boards:</strong> upload a board-prep card list and the skill will flag duplicates so you don't double-study</li>
+                <li><strong>Rebuild an existing deck:</strong> point it at an old deck plus your lecture, and it cleans up the deck against the lecture content</li>
+                <li><strong>Week 1 Leech Review:</strong> upload your Anki leech cards (the ones you keep forgetting) and the skill helps you understand why they're hard to retain</li>
+              </ul>
+            </div>
+          </details>
+          <details class="tool-detail" id="tool-notebooklm">
+            <summary>
+              <span class="detail-summary-left">
+                <span class="detail-tool-name">Lecture-as-Podcast</span>
+                <span class="detail-tool-type">NotebookLM</span>
+              </span>
+              <span class="detail-toggle">+</span>
+            </summary>
+            <div class="detail-body">
+              <h4>What it does</h4>
+              <p>Turns any lecture into a 10–20 minute audio overview where two AI hosts discuss the content conversationally. Built around Google's free <a href="https://notebooklm.google.com" target="_blank" rel="noopener">NotebookLM</a>. The killer feature is interactive mode: you can interrupt the hosts mid-conversation with a question and they'll pause, answer, and continue.</p>
+
+              <h4>What you need</h4>
+              <ul>
+                <li>Free Google account</li>
+                <li>Lecture PDF or any source material (slides, articles, notes)</li>
+              </ul>
+
+              <h4>How to use</h4>
+              <ol>
+                <li>Go to <a href="https://notebooklm.google.com" target="_blank" rel="noopener">notebooklm.google.com</a></li>
+                <li>Click "Create New Notebook"</li>
+                <li>Upload your lecture file (PDF, .pptx, .txt all work)</li>
+                <li>Click "Audio Overview" in the right sidebar</li>
+                <li>Wait ~2–5 minutes</li>
+                <li>Listen in the browser or download as MP3 for your phone</li>
+              </ol>
+
+              <h4>Interactive mode (the killer feature)</h4>
+              <p>Once the podcast is playing:</p>
+              <ul>
+                <li>Click "Interactive mode (beta)"</li>
+                <li>When confused, tap the microphone</li>
+                <li>Ask: <em>"Wait, can you explain why beta-blockers are contraindicated here?"</em></li>
+                <li>The hosts pause, answer, and continue</li>
+              </ul>
+              <p>This moves you from passive listening to active questioning at the exact moment confusion hits.</p>
+
+              <h4>When to use it</h4>
+              <ul>
+                <li>Pre-lecture priming on the way to class</li>
+                <li>Drive time / commute</li>
+                <li>Workouts</li>
+                <li>Walks instead of caffeine for an afternoon slump</li>
+              </ul>
+            </div>
+          </details>
+          <details class="tool-detail" id="tool-diagram">
+            <summary>
+              <span class="detail-summary-left">
+                <span class="detail-tool-name">Lecture-to-Diagram</span>
+                <span class="detail-tool-type">ChatGPT</span>
+              </span>
+              <span class="detail-toggle">+</span>
+            </summary>
+            <div class="detail-body">
+              <h4>What it does</h4>
+              <p>Takes dense lecture content and generates a visual diagram that maps the concepts spatially. Useful when the lecture has too many moving parts to hold in your head, or when prose isn't sticking.</p>
+
+              <h4>What you need</h4>
+              <ul>
+                <li>ChatGPT account (Plus tier recommended for reliable image generation)</li>
+                <li>Lecture PDF, slide image, or pasted text</li>
+              </ul>
+
+              <h4>How to use</h4>
+              <ol>
+                <li>Open ChatGPT</li>
+                <li>Upload your lecture PDF or paste the relevant text</li>
+                <li>Use this starter prompt (below)</li>
+                <li>Refine: ask for simpler layouts, more colors, different orientations</li>
+                <li>Save the image to your notes or Anki</li>
+              </ol>
+
+              <h4>Starter prompt (anti-hallucination)</h4>
+              <pre><code>I'm studying for medical school and the attached lecture covers [TOPIC].
+I need a diagram that helps me visualize this.
+
+CRITICAL ANTI-HALLUCINATION RULES:
+- Only use facts, terms, drugs, mechanisms, and categories that appear in the attached lecture.
+- DO NOT add information from textbooks, board prep, USMLE resources, or your general medical knowledge.
+- DO NOT invent or extrapolate relationships, percentages, or values that aren't in the lecture.
+- Preserve the lecturer's exact terminology and capitalization.
+- If a relationship is unclear from the lecture, leave it out. Do not guess.
+- Every label in the diagram must be traceable to a specific slide or sentence in the lecture.
+
+Now generate an image that:
+1. Identifies the 3–5 most important categories in the lecture
+2. Shows the relationships between them spatially (arrows, hierarchies, branches)
+3. Uses color-coding so each category is distinct
+4. Includes only the key terms that appear in the lecture
+5. Avoids being too dense: readability matters more than completeness
+
+Output: a single clear diagram, not a wall of text. Use a clean medical textbook style.
+
+Before drawing, list which lecture slide(s) each category came from so I can verify.</code></pre>
+
+              <h4>When it shines</h4>
+              <ul>
+                <li>Mechanism-heavy topics (biochem cascades, immune responses, drug pathways)</li>
+                <li>Differential diagnosis trees</li>
+                <li>Anatomy with relationships</li>
+                <li>Treatment algorithms (first-line, second-line, contraindications)</li>
+              </ul>
+
+              <h4>Tips</h4>
+              <ul>
+                <li>Be specific about layout: "flowchart," "hub-and-spoke," "Venn diagram," "decision tree" all produce different outputs</li>
+                <li>Don't try to fit everything: diagrams fail when overloaded</li>
+                <li>Generate 2–3 variants, pick the clearest</li>
+              </ul>
+            </div>
+          </details>
+          <details class="tool-detail" id="tool-practice-questions">
+            <summary>
+              <span class="detail-summary-left">
+                <span class="detail-tool-name">Practice Question Builder</span>
+                <span class="detail-tool-type">Claude Workflow</span>
+              </span>
+              <span class="detail-toggle">+</span>
+            </summary>
+            <div class="detail-body">
+              <h4>What it does</h4>
+              <p>Writes practice questions from your lecture slides with one hard rule: every learning objective gets covered, whether or not it looks interesting. When you ask an AI for practice questions, it gravitates toward the memorable clinical material and quietly skips the plain mechanism and definition objectives. Those are exactly the ones that show up on exams.</p>
+
+              <h4>What you need</h4>
+              <ul>
+                <li>Any AI account (Claude, ChatGPT, or Gemini)</li>
+                <li>Your lecture PDF and its list of learning objectives</li>
+              </ul>
+
+              <h4>Why the structure matters</h4>
+              <p>Most people ask "write me practice questions about this lecture" and take what they get. The output looks good, so you trust it. The gap only becomes visible on exam day. The fix is not a better prompt, it is a validation gate: generate the questions, then check them against the objectives and refuse the batch if any objective is missing.</p>
+
+              <h4>Step 1: Extract the objectives verbatim</h4>
+              <pre><code>Extract every learning objective from this lecture, word for word.
+Number them. Do not summarize, merge, or reword them.
+If an objective has numbered sub-parts, keep each sub-part.</code></pre>
+              <p>Paraphrasing collapses distinct objectives together, and merged objectives are how coverage gaps start.</p>
+
+              <h4>Step 2: Generate with a per-objective quota</h4>
+              <pre><code>For each learning objective, write 4 to 6 practice questions:
+at least 3 multiple choice and at least 1 free response.
+
+Scale the count to the content: 4 questions for a single concept on
+1-2 slides, 5 for a multi-part objective on 3-5 slides, 6 for a
+multi-step or matrix topic on 6 or more slides.
+
+Rules:
+- Every question must be answerable from the slides. Cite the slide number.
+- Each objective needs at least one recall/understand question AND one
+  apply/analyze question.
+- You may not skip an objective for being "too basic" or "just a definition."
+- Every multiple-choice question needs a one-line rationale for each option,
+  explaining why the wrong ones are wrong.</code></pre>
+
+              <h4>Step 3: Run the coverage gate (the step people skip)</h4>
+              <p>Start a <strong>fresh</strong> conversation, attach the objectives and the questions, and ask:</p>
+              <pre><code>Here are the learning objectives and the practice questions.
+For each objective, list how many questions cover it.
+Flag any objective with fewer than 4 questions or zero free-response
+questions. Do not fix anything. Just report the table.</code></pre>
+              <p>Use a new conversation so the model audits the work instead of defending it. Send the gaps back for regeneration, then re-audit until the table is clean.</p>
+
+              <h4>Step 4: Check the questions are grounded</h4>
+              <pre><code>For each question, quote the exact line or figure from the slides that
+supports the correct answer. If you cannot find slide support, mark the
+question UNGROUNDED.</code></pre>
+              <p>Anything ungrounded is either invented or pulled from outside knowledge. This is the highest-value check in the workflow, because a plausible wrong question teaches you a plausible wrong fact.</p>
+
+              <h4>Step 5: Fix the quality tells</h4>
+              <pre><code>Check for: answers clustering on one letter (spread them); the correct
+answer being noticeably longer than the distractors (equalize the lengths);
+parenthetical hints that give away the answer (remove them); two options
+that mean the same thing.</code></pre>
+              <p>Length bias and letter bias are the two habits that make AI-written questions trivially easy in a way that flatters you during review and fails you on the exam.</p>
+
+              <h4>Tips</h4>
+              <ul>
+                <li>Keep the objectives and the questions in separate files, so the audit is easier to run honestly</li>
+                <li>Log what you get wrong, and feed that list in next time so your weak areas get extra questions</li>
+                <li>Free response is worth the effort: multiple choice lets you recognize the answer, free response makes you produce it</li>
+                <li>Do the audit in a new chat every time. A model that just wrote 25 questions is a poor judge of whether it covered everything</li>
+              </ul>
+
+              <h4>Before you upload</h4>
+              <p>Lecture slides may be proprietary to your school, and some clinical material contains protected health information. Confirm with your course director or professor before putting a lecture into an AI tool, and never upload anything with patient identifiers.</p>
+
+              <p><a href="/skills-and-guides/guides/06-practice-question-builder.md">Read the full guide →</a></p>
+            </div>
+          </details>
+          <details class="tool-detail" id="tool-virtual-patient">
+            <summary>
+              <span class="detail-summary-left">
+                <span class="detail-tool-name">Virtual Patient Simulator</span>
+                <span class="detail-tool-type">ChatGPT Workflow</span>
+              </span>
+              <span class="detail-toggle">+</span>
+            </summary>
+            <div class="detail-body">
+              <h4>What it does</h4>
+              <p>Turns a lecture into a patient you can interview. You ask the questions, the patient answers in their own words, and when you say "end encounter" the same model steps out of character and coaches you on what you missed. Six steps can teach you the facts about a disease. None of them teach you to sit across from the person who has it.</p>
+
+              <h4>What you need</h4>
+              <ul>
+                <li>A ChatGPT account. Voice mode is the reason it was built there</li>
+                <li>A lecture PDF, or just the name of a condition</li>
+              </ul>
+
+              <h4>Why this is different from a quiz</h4>
+              <p>A practice question hands you the findings and asks for the diagnosis. A real patient hands you nothing. They tell you their ear hurts. Whether you ever learn about the rash, the facial weakness, or the hearing change depends entirely on what you think to ask. That gap between recognizing information and eliciting it is where most of the actual skill of medicine lives.</p>
+
+              <h4>Step 1: Set the scene</h4>
+              <p>This is one prompt, not four. Both roles are loaded at the start, and a keyword moves between them. Attach the lecture, or just name the condition:</p>
+              <pre><code>Setup: Specialty [cardiology &middot; pulmonology &middot; neuro &middot; OB...], patient age,
+difficulty [beginner &middot; intermediate &middot; advanced], scope [history &middot; +exam &middot; +workup].
+
+Role &amp; Goal: You're a realistic standardized patient during the encounter,
+and my coach afterward.
+
+Ground Rules: Stay in character and talk like a real patient, not a textbook.
+Never volunteer clues, reveal the diagnosis, or invent facts.
+
+The Debrief: When I say "end encounter," step out and coach me: what to keep,
+stop, and improve, the high-yield questions I missed, and a brief differential.
+Start when I say I'm ready.</code></pre>
+              <p>Two rules carry most of the weight. <strong>Never volunteer clues</strong> is what leaves you something to practice; without it the model hands you the full case in its first reply. <strong>Talk like a real patient, not a textbook</strong> is what makes you translate: a patient says their face feels heavy, not that they have unilateral facial paresis. The Setup line is what makes this reusable, since changing four values gives you a different encounter rather than a different disease.</p>
+
+              <h4>Step 2: Take the history</h4>
+              <p>Interview them. Ask open questions first, then narrow. Push on anything vague. You will feel the difference immediately: you have to <em>decide</em> what to ask. If you never ask about hearing, you never find out about the hearing change, and that omission is the lesson. When you are ready, state your diagnosis and your reasoning before asking for feedback. Committing first is what makes the feedback land.</p>
+
+              <h4>Step 3: Say "end encounter"</h4>
+              <pre><code>end encounter</code></pre>
+              <p>Two words. The model drops the patient and becomes your coach: what to keep, what to stop, what to improve, the high-yield questions you missed, and a brief differential.</p>
+              <p>The trigger is the design, not a convenience. Because both roles are loaded from the start, the switch happens on your command rather than the model's judgment, so it never breaks character early to reassure you. And because you choose when to end it, you have already committed to your own read of the case before any coaching arrives. Say your diagnosis and your reasoning out loud before the keyword.</p>
+
+              <h4>Tips</h4>
+              <ul>
+                <li>Interview out loud if you can. Typing lets you compose a careful question; speaking forces you to ask it the way you would in a room</li>
+                <li>Do not peek. Asking "am I close?" mid-interview ruins it. Commit, then say "end encounter"</li>
+                <li>Ask for the hard version: a patient who is a poor historian, is anxious, minimizes symptoms, or answers a different question than the one you asked</li>
+                <li>Turn up the difficulty rather than changing the disease. The same condition at <em>advanced</em> is a different exercise</li>
+                <li>Run the classic, then ask for the same condition atypical with no warning about how it differs</li>
+                <li>Run the same disease three different ways to learn the range of how it shows up</li>
+              </ul>
+
+              <h4>Before you upload</h4>
+              <p>Confirm with your course director or professor before uploading a lecture, and never upload anything containing patient identifiers. Ask for a <em>generated</em> patient rather than pasting in a real case. The simulated patient is also not a real patient: if a presentation does not hang together clinically, check your slides. This builds the habit of asking systematically, but it does not replace standardized patients, clinical skills coursework, or real patient contact.</p>
+
+              <p><a href="/skills-and-guides/guides/07-virtual-patient-simulator.md">Read the full guide →</a></p>
+            </div>
+          </details>
+
+        </div>
+
+        <div class="toolkit-cta">
+          <div class="toolkit-cta-text">
+            <strong>The bigger idea</strong>
+            <span>Using AI as a search engine gives you an answer. Using AI as a workflow gives you a personalized and more efficient way to learn. The next investment in AI medical education should be better workflows, built by the school, with students, for every student.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year"></span> Harrison B. Konsker · Stanford, California
+    </div>
+  </footer>
+
+  <script src="/site.js"></script>
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "739ff832b5e04f0a812adb7fdccaff2c"}'></script>
+</body>
+</html>
